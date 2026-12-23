@@ -1,0 +1,11 @@
+{
+  "name": "juru-catat-panen",
+  "version": "0.1.0",
+  "description": "Harvest recording voice agent on Twilio Conversation Relay",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/simulate.js"
+  }
+}
